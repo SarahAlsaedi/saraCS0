@@ -100,7 +100,7 @@ A mobile application designed to recognize hand gestures and translate them into
 ## Contact
 
 - **Email:** sarakhalid44400@gmail.com
-- **LinkedIn:** [Sarah Khalid Alsaedi]([https://www.linkedin.com/in/sara-khalid-735a1a366](https://www.linkedin.com/in/sarah-khalid-al-saedi-735a1a366/)
+- **LinkedIn:** [Sarah Khalid Alsaedi](https://www.linkedin.com/in/sarah-khalid-al-saedi-735a1a366/)
 - **Location:** Saudi Arabia
 
 ---
